@@ -1,9 +1,28 @@
 ---
-# Only the main Sass file needs front matter (the dashes are enough)
-search: false
+// # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
 @charset "utf-8";
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+
+.homepage-intro {
+  max-width: 760px;
+  margin: 60px auto 65px;
+  padding: 0 20px;
+  text-align: center;
+
+  h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #666;
+  }
+}
