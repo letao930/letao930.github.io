@@ -1,10 +1,10 @@
-
 ---
 layout: splash
 title: "Minnie Zhang"
 permalink: /
 header:
-  image: /assets/images/homepage-banner.jpg
+  overlay_image: /assets/images/homepage-banner.jpg
+  overlay_filter: "0.3"
   caption: ""
 feature_row:
   - image_path: /assets/images/engineering.jpg
@@ -14,7 +14,6 @@ feature_row:
     url: /engineering/
     btn_label: "Explore"
     btn_class: "btn--primary"
-
   - image_path: /assets/images/creating.jpg
     alt: "Creative work and art"
     title: "Creating"
@@ -22,7 +21,6 @@ feature_row:
     url: /creative/
     btn_label: "Discover"
     btn_class: "btn--primary"
-
   - image_path: /assets/images/living.jpg
     alt: "Life and personal experiences"
     title: "Living"
@@ -31,14 +29,9 @@ feature_row:
     btn_label: "Read More"
     btn_class: "btn--primary"
 ---
-<div class="homepage-intro">
-  <h2>A Little Exploration of Engineering, Creating & Living</h2>
 
-  <p>
-    Welcome to my little corner of the internet. I'm an engineering student,
-    creative thinker, and curious explorer, documenting the things I build,
-    the people I meet, and the ideas I discover along the way.
-  </p>
-</div>
+## A Little Exploration of Engineering, Creating & Living
+
+Welcome to my little corner of the internet. I'm an engineering student, creative thinker, and curious explorer, documenting the things I build, the people I meet, and the ideas I discover along the way.
 
 {% include feature_row %}
